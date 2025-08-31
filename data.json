@@ -1,0 +1,32 @@
+{
+  "early": {
+    "period": "Early Internet in India",
+    "years": "1995-2005",
+    "highlights": [
+      "VSNL introduced public internet in 1995.",
+      "Dial-up internet and cyber cafés shaped youth culture.",
+      "ISPs like Sify, BSNL, and Airtel emerged.",
+      "Email and Yahoo Messenger became popular."
+    ]
+  },
+  "broadband": {
+    "period": "Broadband & Mobile Revolution",
+    "years": "2005-2015",
+    "highlights": [
+      "BSNL and Airtel expanded broadband services.",
+      "Cyber cafés became social hubs for Orkut and early gaming.",
+      "Mobile 3G and 4G started reshaping communication.",
+      "Public Wi-Fi introduced in metros and universities."
+    ]
+  },
+  "digital": {
+    "period": "Digital India & 4G Revolution",
+    "years": "2015-Present",
+    "highlights": [
+      "Reliance Jio launched in 2016, making data affordable.",
+      "Mass adoption of WhatsApp, YouTube, and Instagram.",
+      "Government launched Digital India & BharatNet.",
+      "UPI transformed digital payments with apps like Paytm and GPay."
+    ]
+  }
+}
